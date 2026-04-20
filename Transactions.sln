@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "Transactions", "Transactions\Transactions.pyproj", "{D49C951F-C33B-4CB0-BA81-71324EDCCD0F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D49C951F-C33B-4CB0-BA81-71324EDCCD0F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D49C951F-C33B-4CB0-BA81-71324EDCCD0F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {36C31A7F-B78F-48EF-99D8-6FDDF4770932}
+	EndGlobalSection
+EndGlobal
